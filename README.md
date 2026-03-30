@@ -1,4 +1,4 @@
-# notes_app2
+# MindVault — Smart Personal Knowledge Manager
 
 A new Flutter project.
 
